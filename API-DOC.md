@@ -29,7 +29,8 @@ requeried: `repo_url`, `interval_secs`
 DELETE /cancel
 
 {
-  "repo_url" : "{repository_url}"
+  "repo_url" : "{repository_url}",
+  "branch" : "{branch_name}"
 }
 ```
 
