@@ -14,9 +14,12 @@ POST /check
 
 {
   "repo_url" : "{repository_url}",
+  "branch" : "{branch_name}",
   "interval_secs" : "{seconds}"
 }
 ```
+requeried: `repo_url`, `interval_secs`
+
 
 ## 링크 삭제
 
@@ -29,3 +32,5 @@ DELETE /cancel
   "repo_url" : "{repository_url}"
 }
 ```
+
+requeried: `repo_url`
