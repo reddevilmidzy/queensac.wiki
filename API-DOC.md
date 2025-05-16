@@ -18,7 +18,7 @@ POST /check
   "interval_secs" : "{seconds}"
 }
 ```
-requeried: `repo_url`, `interval_secs`
+requeried: `repo_url`
 
 
 ## 링크 삭제
@@ -26,7 +26,7 @@ requeried: `repo_url`, `interval_secs`
 **Request**
 
 ```json
-DELETE /cancel
+DELETE /check
 
 {
   "repo_url" : "{repository_url}",
