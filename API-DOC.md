@@ -13,12 +13,15 @@ GET /health
 POST /check
 
 {
-  "repo_url" : "{repository_url}",
-  "branch" : "{branch_name}",
+    "subscriber" : {
+        "email": "{email}",
+        "repository_url": "{repository_url}",
+        "branch":"{branch_name}"
+    },
   "interval_secs" : "{seconds}"
 }
 ```
-requeried: `repo_url`
+requeried: `repository_url`, `email`
 
 
 ## 링크 삭제
@@ -29,9 +32,12 @@ requeried: `repo_url`
 DELETE /check
 
 {
-  "repo_url" : "{repository_url}",
-  "branch" : "{branch_name}"
+    "subscriber" : {
+        "email": "{email}",
+        "repository_url": "{repository_url}",
+        "branch":"{branch_name}"
+    }
 }
 ```
 
-requeried: `repo_url`
+requeried: `repository_url`, `email`
