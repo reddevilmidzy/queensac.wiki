@@ -41,3 +41,18 @@ DELETE /check
 ```
 
 requeried: `repository_url`, `email`
+
+
+## 실시간 확인
+
+
+**Request**
+```json
+GET /stream
+
+{
+  "repo_url":"{repo_url}",
+  "branch":"{branch_name}"
+}
+```
+requeried: `repo_url`
