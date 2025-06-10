@@ -50,7 +50,7 @@ requeried: `repository_url`, `email`
 
 **Request**
 ```json
-GET /stream
+GET /stream?repo_url={repo_url}
 
 {
   "repo_url":"{repo_url}",
