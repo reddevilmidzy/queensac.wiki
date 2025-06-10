@@ -23,6 +23,7 @@ POST /check
 ```
 requeried: `repository_url`, `email`
 
+<br>
 
 ## 링크 삭제
 
@@ -42,6 +43,7 @@ DELETE /check
 
 requeried: `repository_url`, `email`
 
+<br>
 
 ## 실시간 확인
 
