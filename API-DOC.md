@@ -50,11 +50,11 @@ requeried: `repository_url`, `email`
 
 **Request**
 ```json
-GET /stream?repo_url={repo_url}
+GET /stream?repo_url={repo_url}&branch={branch}
 
 {
   "repo_url":"{repo_url}",
-  "branch":"{branch_name}"
+  "branch":"{branch}"
 }
 ```
 requeried: `repo_url`
