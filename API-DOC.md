@@ -17,8 +17,7 @@ POST /check
         "email": "{email}",
         "repository_url": "{repository_url}",
         "branch":"{branch_name}"
-    },
-  "interval_secs" : "{seconds}"
+    }
 }
 ```
 requeried: `repository_url`, `email`
