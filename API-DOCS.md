@@ -1,7 +1,5 @@
 Welcome to the queensac wiki!
 
-# API DOCS
-
 ## 헬스체크
 
 **Request**
