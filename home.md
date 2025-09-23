@@ -1,4 +1,4 @@
-Welcome to the queensac wiki!
+deprecated API DOCS
 
 ## 헬스체크
 
